@@ -256,7 +256,8 @@ html.is-entering .curtain__in { opacity: 1; transform: none; transition: none; }
 .hero__scroll { position: absolute; right: 22px; top: 50%; writing-mode: vertical-rl; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--milk); z-index: 2; mix-blend-mode: normal; text-shadow: 0 1px 8px rgba(0,0,0,.25); }
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; min-height: 0; padding-bottom: 0; }
-  .hero__media { min-height: 0; aspect-ratio: 4 / 4.6; order: -1; max-height: calc(var(--vh, 1vh) * 62); }
+  /* iPhone (WebKit): розтягнутий елемент сітки з aspect-ratio + max-height схлопувався в 0×0 */
+  .hero__media { min-height: 280px; aspect-ratio: 4 / 4.6; order: -1; max-height: calc(var(--vh, 1vh) * 62); align-self: start; }
   .hero__arch { border-radius: 260px 260px 20px 20px; }
   .hero__badge { left: 14px; bottom: 14px; }
   .hero__scroll { display: none; }
@@ -1140,7 +1141,7 @@ body:has(.hdr.is-hidden) .art-prog { transform: translateY(calc(-1 * var(--hdr))
 .kont__fallback[hidden] { display: none; }
 @media (max-width: 900px) {
   .kont { grid-template-columns: minmax(0, 1fr); }
-  .kont__map { min-height: 0; aspect-ratio: 4 / 4.4; max-height: calc(var(--vh, 1vh) * 70); }
+  .kont__map { min-height: 280px; aspect-ratio: 4 / 4.4; max-height: calc(var(--vh, 1vh) * 70); align-self: start; }
 }
 @media (max-width: 400px) { .krow__big { font-size: 28px; } .kont__route { left: 12px; bottom: 12px; height: 48px; padding: 0 18px; font-size: 14px; } }
 
