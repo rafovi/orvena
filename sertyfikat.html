@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Подарунковий сертифікат — ORVENA</title>
+<meta name="description" content="Подарунковий сертифікат клініки ORVENA: сума або послуга, електронний чи в конверті, дійсний 12 місяців.">
+<meta name="theme-color" content="#F6F1EA">
+<script>(function(){var w=innerWidth,d=document.documentElement,mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}});try{if(!sessionStorage.getItem('orv-seen'))d.classList.add('is-intro');if(sessionStorage.getItem('orv-nav')){sessionStorage.removeItem('orv-nav');d.classList.add('is-entering')}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body data-page="sertyfikat">
+<main>
+
+  <section class="phead wrap">
+    <div class="phead__top" data-reveal>
+      <span class="tab"><b>06</b>Сертифікат</span>
+      <nav class="crumbs" aria-label="Ви тут"><a href="index.html">Головна</a><span>/</span>Сертифікат</nav>
+    </div>
+    <h1 data-split>Турбота <em>у подарунок</em></h1>
+    <div class="phead__row">
+      <p class="phead__lead" data-reveal style="--d:.3s">Подаруйте близькій людині профогляд, обстеження чи просто суму на будь-які послуги клініки. Сертифікат готовий за хвилину.</p>
+      <div class="phead__facts" data-reveal style="--d:.4s">
+        <div><strong>12</strong>місяців дії</div>
+        <div><strong>10</strong>відділень</div>
+        <div><strong>від 500</strong>гривень</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap gft" id="gft">
+    <form class="gft__form" id="gftForm" novalidate>
+      <fieldset class="gft__step">
+        <legend><span>01</span>Що подарувати</legend>
+        <div class="seg" role="radiogroup" aria-label="Тип сертифіката">
+          <button type="button" role="radio" aria-checked="true" data-kind="sum">Суму</button>
+          <button type="button" role="radio" aria-checked="false" data-kind="svc">Послугу</button>
+        </div>
+        <div class="gft__kind" data-for="sum">
+          <div class="chips gft__sums" id="gftSums" role="radiogroup" aria-label="Номінал"></div>
+          <div class="fld gft__own" id="gftOwnBox" hidden>
+            <label for="gftOwn">Своя сума, грн</label>
+            <input id="gftOwn" type="text" inputmode="numeric" autocomplete="off" placeholder="Від 500 до 20 000">
+            <small class="fld__err" id="gftOwnErr"></small>
+          </div>
+        </div>
+        <div class="gft__kind" data-for="svc" hidden>
+          <div class="sel" id="gftSel">
+            <button type="button" class="sel__btn" aria-haspopup="listbox" aria-expanded="false" id="gftSelBtn"><span id="gftSelTxt"></span><i aria-hidden="true"></i></button>
+            <ul class="sel__list" role="listbox" id="gftSelList" tabindex="-1" aria-label="Послуга"></ul>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="gft__step">
+        <legend><span>02</span>Підпис</legend>
+        <div class="gft__two">
+          <div class="fld"><label for="gftTo">Для кого</label><input id="gftTo" type="text" maxlength="28" placeholder="Напр.: Мама" autocomplete="off"></div>
+          <div class="fld"><label for="gftFrom">Від кого</label><input id="gftFrom" type="text" maxlength="28" placeholder="Напр.: Оля" autocomplete="off"></div>
+        </div>
+        <div class="fld"><label for="gftMsg">Побажання <small id="gftMsgN">0 / 120</small></label><textarea id="gftMsg" rows="3" maxlength="120" placeholder="Кілька теплих слів"></textarea></div>
+      </fieldset>
+
+      <fieldset class="gft__step">
+        <legend><span>03</span>Формат</legend>
+        <div class="opts" role="radiogroup" aria-label="Формат">
+          <button type="button" class="opt" role="radio" aria-checked="true" data-fmt="e"><b>Електронний</b><span>Надішлемо у Telegram, Viber або на пошту одразу після оплати</span></button>
+          <button type="button" class="opt" role="radio" aria-checked="false" data-fmt="p"><b>У подарунковому конверті</b><span>Заберіть на рецепції — безкоштовно, з 8:00 до 21:00</span></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="gft__step">
+        <legend><span>04</span>Ваші контакти</legend>
+        <div class="gft__two">
+          <div class="fld"><label for="gftName">Ваше ім’я</label><input id="gftName" type="text" autocomplete="name" placeholder="Ім’я"><small class="fld__err"></small></div>
+          <div class="fld"><label for="gftTel">Телефон</label><input id="gftTel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380 __ ___ __ __"><small class="fld__err"></small></div>
+        </div>
+      </fieldset>
+
+      <div class="gft__submit">
+        <button type="submit" class="btn btn--terra">Замовити сертифікат <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        <p>Оплата — після дзвінка адміністратора. <span class="gft__concept">Концепт-сайт: заявка нікуди не надсилається.</span></p>
+      </div>
+    </form>
+
+    <div class="gft__side">
+      <div class="gcard" id="gcard" aria-live="polite">
+        <div class="gcard__arch" aria-hidden="true"></div>
+        <div class="gcard__top"><span class="gcard__logo">ORVENA</span><span class="gcard__no">Подарунковий сертифікат</span></div>
+        <div class="gcard__mid">
+          <small id="gcKind">Номінал</small>
+          <strong id="gcVal">2 000 грн</strong>
+          <em id="gcMsg"></em>
+        </div>
+        <div class="gcard__bot">
+          <div><small>Для</small><b id="gcTo">—</b></div>
+          <div><small>Від</small><b id="gcFrom">—</b></div>
+          <div class="gcard__till"><small>Дійсний до</small><b id="gcTill"></b></div>
+        </div>
+        <span class="gcard__env" id="gcEnv" hidden>у конверті</span>
+      </div>
+      <p class="gft__hint">Так виглядатиме сертифікат. Змінюйте поля — і він оновиться.</p>
+    </div>
+
+    <div class="gft__ok" id="gftOk" hidden tabindex="-1">
+      <span class="gft__okic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <h2>Дякуємо! Заявку прийнято</h2>
+      <p id="gftOkTxt"></p>
+      <p class="gft__concept">Це концепт-сайт для портфоліо: заявка нікуди не надсилається.</p>
+      <button type="button" class="btn btn--ghost" id="gftAgain">Оформити ще один</button>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec-head">
+      <div><span class="tab"><b>→</b>Як це працює</span><h2 data-split>Три кроки до подарунка</h2></div>
+    </div>
+    <div class="appr__grid gsteps">
+      <article data-reveal><span>01</span><h3>Оформіть</h3><p>Оберіть суму чи послугу, підпишіть сертифікат і залиште телефон.</p></article>
+      <article data-reveal style="--d:.08s"><span>02</span><h3>Оплатіть</h3><p>Адміністратор зателефонує протягом 15 хвилин і надішле посилання на оплату карткою.</p></article>
+      <article data-reveal style="--d:.16s"><span>03</span><h3>Подаруйте</h3><p>Електронний сертифікат прийде в месенджер, конверт чекатиме на рецепції.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:clamp(60px,8vw,120px)">
+    <div class="faq">
+      <div class="faq__side">
+        <span class="tab"><b>?</b>Питання</span>
+        <h2 data-split>Часті питання</h2>
+        <p data-reveal>Не знайшли відповіді? Зателефонуйте — <a href="tel:+380445552740">+380 44 555 27 40</a>.</p>
+      </div>
+      <div class="faq__list" id="gftFaq"></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <a class="next" href="kontakty.html">
+      <span class="next__lbl">Наступний розділ</span>
+      <span class="next__t" style="--len:8"><b>07</b><span>Контакти</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+</main>
+<script src="js/data.js?v=4"></script>
+<script src="js/depts.js?v=1"></script>
+<script src="js/sertyfikat.js?v=2"></script>
+<script src="js/core.js?v=5"></script>
+<script src="js/book.js?v=4"></script>
+</body>
+</html>

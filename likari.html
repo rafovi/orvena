@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лікарі — ORVENA, Київ</title>
+<meta name="description" content="Лікарі клініки ORVENA на Подолі: 10 спеціалістів із досвідом від 8 років. Пошук за ім’ям, відділенням або симптомом.">
+<meta name="theme-color" content="#F6F1EA">
+<script>(function(){var w=innerWidth,d=document.documentElement,mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}});try{if(!sessionStorage.getItem('orv-seen'))d.classList.add('is-intro');if(sessionStorage.getItem('orv-nav')){sessionStorage.removeItem('orv-nav');d.classList.add('is-entering')}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body data-page="likari">
+<main>
+
+  <section class="phead wrap">
+    <div class="phead__top" data-reveal>
+      <span class="tab"><b>02</b>Лікарі</span>
+      <nav class="crumbs" aria-label="Ви тут"><a href="index.html">Головна</a><span>/</span>Лікарі</nav>
+    </div>
+    <h1 data-split>Лікарі, до яких <em>повертаються</em></h1>
+    <div class="phead__row">
+      <p class="phead__lead" data-reveal style="--d:.3s">Десять спеціалістів, кожен — із досвідом від 8 років. Оберіть відділення або знайдіть лікаря за ім’ям чи тим, що турбує.</p>
+      <div class="phead__facts" data-reveal style="--d:.4s">
+        <div><strong id="docN">10</strong>лікарів</div>
+        <div><strong id="docAvg">14</strong>років — середній досвід</div>
+        <div><strong>7</strong>днів на тиждень</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap dlist">
+    <div class="dbar" data-reveal>
+      <div class="find__box dbar__box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <label class="sr" for="docQ">Пошук лікаря</label>
+        <input id="docQ" type="text" placeholder="Ім’я, спеціальність або що турбує" autocomplete="off" spellcheck="false">
+        <span class="dbar__found" id="docFound" aria-live="polite"></span>
+        <button type="button" id="docClear" class="find__clear" aria-label="Очистити" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="dbar__rail" id="docRail">
+        <div class="dbar__tabs" id="docTabs" role="group" aria-label="Відділення"></div>
+        <button type="button" class="dbar__arr dbar__arr--l" data-dir="-1" aria-label="Гортати вкладки ліворуч" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="dbar__arr dbar__arr--r" data-dir="1" aria-label="Гортати вкладки праворуч" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="dgrid" id="docGrid"></div>
+    <div class="svc__empty" id="docEmpty" hidden>
+      <h3>Нікого не знайшли</h3>
+      <p>Спробуйте інше слово або зателефонуйте — адміністратор підкаже лікаря: <a href="tel:+380445552740">+380 44 555 27 40</a></p>
+      <button type="button" class="btn btn--ghost" id="docReset">Скинути фільтр</button>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="when">
+      <div class="when__side">
+        <span class="tab"><b>→</b>Команда</span>
+        <h2 data-split>Як ми обираємо лікарів</h2>
+        <p data-reveal>До команди потрапляє приблизно один кандидат із семи. І навіть після цього лікар щороку доводить, що варто працювати разом.</p>
+      </div>
+      <ol class="when__list">
+        <li data-reveal><span>01</span><div><h3>Досвід від 8 років</h3><p>Лікар уже бачив сотні схожих випадків і знає, коли варто зачекати, а коли діяти одразу.</p></div></li>
+        <li data-reveal><span>02</span><div><h3>Навчання щороку</h3><p>Кожен проходить міжнародні курси й конференції. Клініка оплачує половину вартості навчання.</p></div></li>
+        <li data-reveal><span>03</span><div><h3>Розбори складних випадків</h3><p>Щочетверга лікарі різних відділень разом обговорюють пацієнтів, яким потрібен погляд кількох спеціалістів.</p></div></li>
+        <li data-reveal><span>04</span><div><h3>Відгуки пацієнтів</h3><p>Після кожного прийому ми питаємо, чи все було зрозуміло. Оцінки бачить головний лікар, а не лише сам лікар.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="book">
+      <div class="pic"><img src="img/care-hands.webp" alt="Лікар розмовляє з пацієнтом за столом" loading="lazy" decoding="async"></div>
+      <div class="book__in">
+        <div>
+          <h2 data-split>Не знаєте, до кого записатися?</h2>
+          <p data-reveal>Опишіть, що турбує, — адміністратор порадить лікаря й найближчий вільний час.</p>
+        </div>
+        <div class="book__acts" data-reveal>
+          <a class="btn btn--light" href="kontakty.html#zapys" data-book>Записатися онлайн <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="tel" href="tel:+380445552740">+380 44 555 27 40</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <a class="next" href="poslugy.html">
+      <span class="next__lbl">Наступний розділ</span>
+      <span class="next__t" style="--len:7"><b>03</b><span>Послуги</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+</main>
+<script src="js/data.js?v=4"></script>
+<script src="js/depts.js?v=1"></script>
+<script src="js/doctors.js?v=2"></script>
+<script src="js/likari.js?v=6"></script>
+<script src="js/core.js?v=5"></script>
+<script src="js/book.js?v=4"></script>
+</body>
+</html>

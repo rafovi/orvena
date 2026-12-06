@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Послуги й ціни — ORVENA</title>
+<meta name="description" content="10 відділень клініки ORVENA на Подолі: послуги, ціни та пошук лікаря за симптомами.">
+<meta name="theme-color" content="#F6F1EA">
+<script>(function(){var w=innerWidth,d=document.documentElement,mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}});try{if(!sessionStorage.getItem('orv-seen'))d.classList.add('is-intro');if(sessionStorage.getItem('orv-nav')){sessionStorage.removeItem('orv-nav');d.classList.add('is-entering')}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body data-page="poslugy">
+<main>
+
+  <section class="phead wrap">
+    <div class="phead__top" data-reveal>
+      <span class="tab"><b>03</b>Послуги</span>
+      <nav class="crumbs" aria-label="Ви тут"><a href="index.html">Головна</a><span>/</span>Послуги</nav>
+    </div>
+    <h1 data-split>10 відділень і&nbsp;чесні <em>ціни</em></h1>
+    <div class="phead__row">
+      <p class="phead__lead" data-reveal style="--d:.3s">Від профогляду до амбулаторної операції — під одним дахом. Ціну обстежень лікар називає до їх початку, а не на касі.</p>
+      <div class="phead__facts" data-reveal style="--d:.4s">
+        <div><strong>10</strong>відділень</div>
+        <div><strong id="svcCount">60</strong>послуг у прайсі</div>
+        <div><strong id="svcMin">350 ₴</strong>найдоступніша послуга</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap svc">
+    <div class="find" data-reveal>
+      <label class="find__lbl" for="svcQ">Не знаєте, до кого йти? Опишіть, що турбує</label>
+      <div class="find__box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="svcQ" type="text" placeholder="Напр.: болить коліно" autocomplete="off" spellcheck="false">
+        <button type="button" id="svcClear" class="find__clear" aria-label="Очистити" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="chips"><span>Часто шукають:</span><button type="button">болить коліно</button><button type="button">родимки</button><button type="button">вагітність</button><button type="button">щитоподібна</button><button type="button">варикоз</button><button type="button">випадає волосся</button></div>
+      <p class="find__found" id="svcFound" aria-live="polite"></p>
+    </div>
+    <div class="svc__grid" id="svc"></div>
+    <div class="svc__empty" id="svcEmpty" hidden>
+      <h3>Не знайшли відповідного відділення</h3>
+      <p>Зателефонуйте — адміністратор вислухає й підкаже лікаря: <a href="tel:+380445552740">+380 44 555 27 40</a></p>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:clamp(80px,11vw,160px)">
+    <div class="book">
+      <div class="pic"><img src="img/consult.webp" alt="Лікарка розмовляє з пацієнткою" loading="lazy" decoding="async"></div>
+      <div class="book__in">
+        <div>
+          <h2 data-split>Підберемо лікаря за симптомами</h2>
+          <p data-reveal>Опишіть, що турбує, — адміністратор порадить спеціаліста й найближчий вільний час.</p>
+        </div>
+        <div class="book__acts" data-reveal>
+          <a class="btn btn--light" href="kontakty.html#zapys" data-book>Записатися онлайн <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="tel" href="tel:+380445552740">+380 44 555 27 40</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <a class="next" href="blog.html">
+      <span class="next__lbl">Наступний розділ</span>
+      <span class="next__t"><b>04</b><span>Блог</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+</main>
+<script src="js/data.js?v=4"></script>
+<script src="js/depts.js?v=1"></script>
+<script src="js/poslugy.js?v=3"></script>
+<script src="js/core.js?v=5"></script>
+<script src="js/book.js?v=4"></script>
+</body>
+</html>

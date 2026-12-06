@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Блог — ORVENA, Київ</title>
+<meta name="description" content="Статті лікарів клініки ORVENA: про здоров’я простими словами, без паніки й зайвих призначень.">
+<meta name="theme-color" content="#F6F1EA">
+<script>(function(){var w=innerWidth,d=document.documentElement,mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}});try{if(!sessionStorage.getItem('orv-seen'))d.classList.add('is-intro');if(sessionStorage.getItem('orv-nav')){sessionStorage.removeItem('orv-nav');d.classList.add('is-entering')}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body data-page="blog">
+<main>
+
+  <section class="phead wrap">
+    <div class="phead__top" data-reveal>
+      <span class="tab"><b>04</b>Блог</span>
+      <nav class="crumbs" aria-label="Ви тут"><a href="index.html">Головна</a><span>/</span>Блог</nav>
+    </div>
+    <h1 data-split>Про здоров’я — <em>без паніки</em></h1>
+    <div class="phead__row">
+      <p class="phead__lead" data-reveal style="--d:.3s">Наші лікарі пояснюють прості речі простими словами: що нормально, що варто перевірити і коли справді час до лікаря.</p>
+      <div class="phead__facts" data-reveal style="--d:.4s">
+        <div><strong id="blogN">9</strong>статей</div>
+        <div><strong id="blogT">9</strong>тем</div>
+        <div><strong>100%</strong>написали лікарі</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap blist">
+    <a class="bfeat" id="blogFeat" href="#"></a>
+
+    <div class="dbar bbar" data-reveal>
+      <div class="dbar__rail" id="blogRail">
+        <div class="dbar__tabs" id="blogTabs" role="group" aria-label="Теми"></div>
+        <button type="button" class="dbar__arr dbar__arr--l" data-dir="-1" aria-label="Гортати теми ліворуч" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="dbar__arr dbar__arr--r" data-dir="1" aria-label="Гортати теми праворуч" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <span class="bbar__found" id="blogFound" aria-live="polite"></span>
+    </div>
+
+    <div class="bgrid" id="blogGrid"></div>
+  </section>
+
+  <section class="wrap" style="padding-top:clamp(80px,11vw,160px)">
+    <div class="book">
+      <div class="pic"><img src="img/consult.webp" alt="Лікарка розмовляє з пацієнткою" loading="lazy" decoding="async"></div>
+      <div class="book__in">
+        <div>
+          <h2 data-split>Стаття не замінить прийом</h2>
+          <p data-reveal>Якщо щось із прочитаного нагадало про вас — запишіться, і лікар відповість на ваші питання особисто.</p>
+        </div>
+        <div class="book__acts" data-reveal>
+          <a class="btn btn--light" href="kontakty.html#zapys" data-book>Записатися онлайн <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="tel" href="tel:+380445552740">+380 44 555 27 40</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <a class="next" href="vidguky.html">
+      <span class="next__lbl">Наступний розділ</span>
+      <span class="next__t" style="--len:7"><b>05</b><span>Відгуки</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+</main>
+<script src="js/data.js?v=4"></script>
+<script src="js/blog.js?v=1"></script>
+<script src="js/core.js?v=5"></script>
+<script src="js/book.js?v=4"></script>
+</body>
+</html>

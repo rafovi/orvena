@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Контакти — ORVENA, Поділ, Київ</title>
+<meta name="description" content="Клініка ORVENA: вул. Межигірська, 22, Поділ. Щодня 8:00–21:00, +380 44 555 27 40, Telegram і Viber.">
+<meta name="theme-color" content="#F6F1EA">
+<script>(function(){var w=innerWidth,d=document.documentElement,mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}});try{if(!sessionStorage.getItem('orv-seen'))d.classList.add('is-intro');if(sessionStorage.getItem('orv-nav')){sessionStorage.removeItem('orv-nav');d.classList.add('is-entering')}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body data-page="kontakty">
+<main>
+
+  <section class="phead wrap">
+    <div class="phead__top" data-reveal>
+      <span class="tab"><b>07</b>Контакти</span>
+      <nav class="crumbs" aria-label="Ви тут"><a href="index.html">Головна</a><span>/</span>Контакти</nav>
+    </div>
+    <h1 data-split>Чекаємо вас <em>на Подолі</em></h1>
+  </section>
+
+  <section class="wrap kont">
+    <div class="kont__info" id="kontInfo"></div>
+    <div class="kont__map">
+      <div class="kont__mapbox" id="map" role="region" aria-label="Карта: клініка ORVENA на вулиці Межигірській"></div>
+      <div class="kont__fallback" id="mapFallback" hidden>
+        <p>Карта не завантажилась. Адреса: <b id="mapAddr"></b></p>
+      </div>
+      <a class="btn kont__route" id="mapRoute" target="_blank" rel="noopener">Прокласти маршрут <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec-head">
+      <div><span class="tab"><b>→</b>Як дістатися</span><h2 data-split>Легко знайти, зручно доїхати</h2></div>
+      <p data-reveal>Клініка — у тихому дворі старого будинку. Якщо загубитесь, зателефонуйте: адміністратор зустріне біля арки.</p>
+    </div>
+    <div class="appr__grid kway">
+      <article data-reveal><span>01</span><h3>Метро</h3><p>«Контрактова площа», вихід на вулицю Межигірську. Далі 5 хвилин пішки прямо, повз Флорівський монастир.</p></article>
+      <article data-reveal style="--d:.08s"><span>02</span><h3>Авто</h3><p>Безкоштовне паркування на 6 місць у дворі для пацієнтів. Скажіть номер авто під час запису — шлагбаум відкриємо заздалегідь.</p></article>
+      <article data-reveal style="--d:.16s"><span>03</span><h3>Вхід</h3><p>Через арку будинку № 22, у дворі — дерев’яні двері з табличкою ORVENA. Є пандус і ліфт на другий поверх.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="zapys">
+    <div class="book">
+      <div class="pic"><img src="img/int-hall.webp" alt="Світлий хол клініки біля рецепції" loading="lazy" decoding="async" style="object-position:50% 60%"></div>
+      <div class="book__in">
+        <div>
+          <h2 data-split>Запис на прийом</h2>
+          <p data-reveal>Оберіть відділення, лікаря й зручний час онлайн — або зателефонуйте, і адміністратор підбере все за вас.</p>
+        </div>
+        <div class="book__acts" data-reveal>
+          <a class="btn btn--light" href="kontakty.html#zapys" data-book>Записатися онлайн <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="tel" href="tel:+380445552740">+380 44 555 27 40</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <a class="next" href="index.html">
+      <span class="next__lbl">Повернутися</span>
+      <span class="next__t" style="--len:7"><b>00</b><span>Головна</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+</main>
+<script src="js/data.js?v=4"></script>
+<script src="js/kontakty.js?v=2"></script>
+<script src="js/core.js?v=5"></script>
+<script src="js/book.js?v=4"></script>
+</body>
+</html>
