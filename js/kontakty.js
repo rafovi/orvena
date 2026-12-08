@@ -1,4 +1,4 @@
-/* ORVENA — сторінка «Контакти»: контакти, «зараз відчинено», карта Leaflet. Малює ДО core.js */
+/* ORVENA — сторінка «Контакти»: контакти, «зараз відчинено», карта Google. Малює ДО core.js */
 (function () {
   const D = window.ORV;
   const $ = (s, r = document) => r.querySelector(s);
@@ -46,47 +46,11 @@
   $('#mapRoute').href = route;
   $('#mapAddr').textContent = D.address;
 
-  /* карта: Leaflet підвантажуємо, лише коли блок наближається до екрана */
+  /* карта Google (код embed-maps.org): вантажимо, лише коли блок наближається до екрана */
   const box = $('#map');
-  const fail = () => { box.hidden = true; $('#mapFallback').hidden = false; };
-  const load = () => new Promise((ok, no) => {
-    if (window.L) return ok();
-    const css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
-    document.head.append(css);
-    const s = document.createElement('script');
-    s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-    s.onload = ok; s.onerror = no;
-    document.head.append(s);
-  });
-  const init = () => {
-    const touch = matchMedia('(hover: none)').matches;
-    const map = L.map(box, {
-      center: [lat + .0012, lng], zoom: 16, scrollWheelZoom: false, zoomControl: false,
-      dragging: !touch, tap: false, attributionControl: true
-    });
-    L.control.zoom({ position: 'bottomright', zoomInTitle: 'Наблизити', zoomOutTitle: 'Віддалити' }).addTo(map);
-    // плитки OpenStreetMap (без ключа; CARTO тепер вимагає API-ключ і малює «API KEY REQUIRED»)
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-    }).on('tileerror', () => { if (!box.querySelector('.leaflet-tile-loaded')) fail(); }).addTo(map);
-    const icon = L.divIcon({
-      className: 'kpin', iconSize: [58, 70], iconAnchor: [29, 68],
-      html: '<span class="kpin__in"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 3a13 13 0 1 0 0 26 13 13 0 0 0 0-26Z"/><path d="M16 9v14M9 16h14" stroke="#E9A98C" stroke-width="2.2"/></svg></span><b>ORVENA</b>'
-    });
-    L.marker([lat, lng], { icon, keyboard: false, title: 'ORVENA' }).addTo(map);
-    // на телефоні карту двома пальцями; підказка, щоб прокрутка сторінки не «застрягала» в карті
-    if (touch) {
-      box.insertAdjacentHTML('beforeend', '<span class="kont__hint">Двома пальцями — рухати карту</span>');
-      map.on('touchstart', e => { if (e.originalEvent && e.originalEvent.touches.length > 1) map.dragging.enable(); });
-      box.addEventListener('touchstart', e => { if (e.touches.length > 1) map.dragging.enable(); else map.dragging.disable(); }, { passive: true });
-    }
-    new ResizeObserver(() => map.invalidateSize()).observe(box);
-  };
   new IntersectionObserver((es, o) => {
     if (!es[0].isIntersecting) return;
     o.disconnect();
-    load().then(init).catch(fail);
+    box.innerHTML = `<iframe title="ORVENA на карті" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${lat},${lng}&t=m&z=16&ie=UTF8&iwloc=B&output=embed"></iframe>`;
   }, { rootMargin: '600px 0px' }).observe(box);
 })();
